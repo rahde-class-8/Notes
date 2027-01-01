@@ -3,9 +3,9 @@ resource "aws_vpc" "balerica-vpc" {
   cidr_block = "10.20.0.0/16"
 
   tags = {
-    Name = "balerica-vpc"
+    Name    = "balerica-vpc"
     Service = "application1"
-    Owner = "Chewbacca"
-    Planet = "Mustafar"
+    Owner   = "Chewbacca"
+    Planet  = "Mustafar"
   }
 }

@@ -7,14 +7,6 @@ terraform {
       version = "~> 6.0"
     }
   }
-
-  backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
-    key          = "actions/state"
-    region       = "us-east-2"
-    use_lockfile = true
-    encrypt      = true
-  }
 }
 
 # Configure the AWS Provider
